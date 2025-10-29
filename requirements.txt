@@ -1,0 +1,17 @@
+torch
+hydra-core
+timm
+omegaconf
+numpy
+pandas
+lightning
+segmentation_models_pytorch
+wandb
+rasterio
+albumentations
+transformers
+PyWavelets
+geopandas
+scikit-learn
+rich
+matplotlib

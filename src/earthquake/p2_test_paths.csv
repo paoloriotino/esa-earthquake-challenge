@@ -1,0 +1,3 @@
+area,city_id,city,image_path_pre_list,image_path_post_list,annotations_testing_path
+Turkey,98,antakya_west,"[98-pre_DS_PHR1B_202010030842090_FR1_PX_E036N36_0205_01451_testing-calibrated]","[98-post_DS_PHR1B_202302070800206_FR1_PX_E036N36_0206_01222_testing-calibrated]",_Annotations/Call_919_Turkey/antakya_west_testing.gpkg
+Myanmar,99,mandalay,"[99-3-pre_WV02N21_849583E096_0173612024123000000000MS00-calibrated, 99-2-pre_WV02N21_930972E096_0381942025032300000000MS00-calibrated, 99-1-pre_WV02N21_843194E096_0380552025032300000000MS00-calibrated]","[99-post_DS_PHR1A_202503310423499_FR1_PX_E096N21_0123_02290-calibrated]",_Annotations/Call_1095_Myanmar/mandalay_testing.gpkg
